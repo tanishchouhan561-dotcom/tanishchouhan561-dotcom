@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=30&pause=1000&center=true&vCenter=true&width=600&lines=Hi+👋,+I'm+Tanish+Chouhan;B.Tech+CSE+Student;Backend+Developer;" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=30&pause=1000&center=true&vCenter=true&width=600&lines=Hi+👋,+I'm+Tanish+Chouhan;B.Tech+CSE+Student;Web+Developer;" />
 </p>
 
 
