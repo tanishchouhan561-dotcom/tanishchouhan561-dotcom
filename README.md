@@ -1,14 +1,8 @@
 <h1 text-aling="center">Tanish Chouhan</h1>
 
 
-
 <p align="center">
-  <img src="images/iist-scaled.jpeg" width="225" Height="65">
-  <img src="images/logo.jpeg.png" width="500" Height="65">
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=30&pause=1000&center=true&vCenter=true&width=600&lines=Hi+👋,+I'm+Tanish+Chouhan;B.Tech+CSE+Student;MERN+Stack+Developer;Open+Source+Contributor+SSoC2026" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=30&pause=1000&center=true&vCenter=true&width=600&lines=Hi+👋,+I'm+Tanish+Chouhan;B.Tech+CSE+Student;Backend+Developer;" />
 </p>
 
 
